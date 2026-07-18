@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sonali ❤️</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff4e8b,#ffb6c1);
+text-align:center;
+color:white;
+overflow:hidden;
+}
+h1{
+margin-top:30px;
+font-size:45px;
+animation: glow 2s infinite alternate;
+}
+@keyframes glow{
+from{ text-shadow:0 0 10px white;}
+to{ text-shadow:0 0 30px yellow;}
+}
+img{
+width:300px;
+max-width:90%;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 0 20px white;
+}
+p{
+font-size:22px;
+padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🎉 Happy Birthday Sonali 🎂</h1>
+
+<img src="photo1.jpg" id="photo">
+
+<p>
+💖 Wishing you endless happiness, success and smiles.<br>
+Have a wonderful birthday! 🎂🎈
+</p>
+
+<script>
+let photos=["photo1.jpg","photo2.jpg","photo3.jpg"];
+let i=0;
+setInterval(()=>{
+i=(i+1)%photos.length;
+document.getElementById("photo").src=photos[i];
+},2500);
+</script>
+
+</body>
+</html>
